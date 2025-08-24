@@ -1,0 +1,47 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# IDE and Editor
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Build directories
+build/
+dist/
+.client/build/
+
+# macOS
+.DS_Store
+
+# Database
+*.db
+*.sqlite
+
+# Testing
+coverage/
+
+# Debug logs
+*.log
+
+# Client (React) specific
+/client/.env
+/client/build/
+/client/coverage/
+
+# Server specific
+/server/.env
+/server/uploads/
